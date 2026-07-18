@@ -1,0 +1,29 @@
+# Arduino build artifacts
+*.elf
+*.hex
+*.bin
+*.eep
+*.map
+*.lst
+*.sym
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local secrets and environment files
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+secrets.json
